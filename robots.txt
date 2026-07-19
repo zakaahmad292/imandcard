@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://imandcards.lovable.app/sitemap.xml
+Sitemap: https://kissimmeecardiology.com/sitemap.xml
