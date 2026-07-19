@@ -41,3 +41,7 @@ If you do not use GitHub CLI, create an empty repo on GitHub, then run the `git 
 ## Mirror summary
 
 Downloaded 42 public same-origin files from the deployed app. Added local route fallback files and `404.html` for static hosting.
+
+## Hostinger deployment note
+
+This repository is currently configured for root-domain hosting, e.g. `https://yellow-capybara-127011.hostingersite.com/`, with assets served from `/assets/` and uploads from `/lovable-uploads/`. Upload the contents of this folder/repository to Hostinger's public web root, not inside an `imandcard` subfolder.
