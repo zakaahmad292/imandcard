@@ -2,7 +2,9 @@
 
 **Last updated:** July 19, 2026
 **Repo:** https://github.com/zakaahmad292/imandcard
-**Local working copy:** `E:\Claude project 2026\iamcard\imandcards-site`
+**Local working copies:**
+- macOS/Codex: `/Users/zak/Documents/Codex/imandcard`
+- Previous Windows/Claude location: `E:\Claude project 2026\iamcard\imandcards-site`
 **Practice:** Internal Medicine and Cardiology Associates, 1819 West Oak St, Kissimmee, FL 34741 — Dr. Nasir Rahmatullah, MD, FACC (cardiology) and Dr. Mehr Rahmatullah, MD (internal medicine).
 
 ## What this repo is
@@ -51,6 +53,10 @@ Weighted score **5.1/10 (Average)** — Headline 7, CTA 4, Objection Handling 7,
 5. **Add a real logo** file and point the JSON-LD `logo` at it (currently `placeholder.svg`; the PNG in `lovable-uploads/` is an "Unofficial Copy" print watermark, not a logo).
 6. **Install analytics** (GA4 or similar) — nothing is tracking since `~flock.js` was removed.
 7. Optional conversion improvements (owner approval needed, architecture currently frozen): hero "Book an Appointment" CTA anchored to `#contact`, Google rating/testimonials near CTAs, "Se habla Español" badge, move office-rental section off homepage.
+
+## Codex audit update — 2026-07-19
+
+See `SEO-MARKETING-AUDIT-2026-07-19.md`. Codex independently verified the homepage audience conflict and found that Contact links on key non-home pages point to `#contact` even though those pages contain no matching target. No live deployment was performed.
 
 ## How to preview locally
 
